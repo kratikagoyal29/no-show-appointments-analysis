@@ -25,7 +25,6 @@ The analysis follows a structured data analytics workflow:
 ## 🛠 Tools & Technologies
 - Python
 - Pandas
-- NumPy
 - Jupyter Notebook
 - VS Code
 
